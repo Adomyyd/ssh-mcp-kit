@@ -1,0 +1,19 @@
+{
+  "name": "ssh-mcp-kit",
+  "version": "1.0.0",
+  "description": "Portable ssh-mcp-helper skill plus @fangjunjie/ssh-mcp-server configuration, managed through cc-switch.",
+  "upstream": {
+    "npm": "@fangjunjie/ssh-mcp-server",
+    "testedVersion": "1.11.0"
+  },
+  "skill": {
+    "name": "ssh-mcp-helper",
+    "path": "ssh-mcp-helper",
+    "installTarget": "~/.agents/skills/ssh-mcp-helper"
+  },
+  "defaults": {
+    "configPath": "~/.ssh-mcp/ssh-mcp-config.json",
+    "apps": "codex,opencode",
+    "preset": "workspace"
+  }
+}

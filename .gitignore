@@ -1,0 +1,6 @@
+dist/
+import/
+*.zip
+*.bak-*
+**/deep-link.txt
+**/*.url

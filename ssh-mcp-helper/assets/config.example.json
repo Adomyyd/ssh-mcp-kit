@@ -1,0 +1,47 @@
+{
+  "gpu-node": {
+    "host": "192.0.2.10",
+    "port": 22,
+    "username": "ubuntu",
+    "privateKey": "C:/Users/your-name/.ssh/id_ed25519",
+    "commandTimeoutMs": 120000,
+    "allowedRemotePaths": [
+      "/home/ubuntu/project"
+    ],
+    "commandWhitelist": [
+      "^pwd$",
+      "^whoami$",
+      "^id$",
+      "^hostname$",
+      "^date$",
+      "^uptime$",
+      "^uname(?: -[a-zA-Z]+)*$",
+      "^df(?: -[A-Za-z]+)*(?: [A-Za-z0-9_./\\-]+)?$",
+      "^ls(?: -[A-Za-z]+)*(?: [A-Za-z0-9_./*?\\-]+)*$",
+      "^cat [A-Za-z0-9_./\\-]+$",
+      "^head(?: -n [0-9]+)? [A-Za-z0-9_./\\-]+$",
+      "^tail(?: -n [0-9]+)? [A-Za-z0-9_./\\-]+$",
+      "^ps (?:aux|-ef|-u [a-z]+)$",
+      "^nvidia-smi(?: [A-Za-z0-9_=,.:\\-]+)*$",
+      "^tmux (?:ls|list-sessions)$"
+    ],
+    "commandBlacklist": [
+      "(?:^|[\\s/])sudo(?:[\\s]|$)",
+      "(?:^|[\\s/])su\\s",
+      "(?:^|[\\s/])chown(?:[\\s]|$)",
+      "(?:^|[\\s/])dd(?:[\\s]|$)",
+      "(?:^|[\\s/])mkfs",
+      "(?:^|[\\s/])shutdown(?:[\\s]|$)",
+      "(?:^|[\\s/])reboot(?:[\\s]|$)",
+      "(?:^|[\\s/])systemctl(?:[\\s]|$)",
+      "(?:^|[\\s/])crontab(?:[\\s]|$)",
+      "(?:^|[\\s/])curl(?:[\\s]|$)",
+      "(?:^|[\\s/])wget(?:[\\s]|$)",
+      "(?:^|[\\s/])(?:nc|ncat|netcat)(?:[\\s]|$)",
+      "(?:^|[\\s/])scp(?:[\\s]|$)",
+      "(?:^|[\\s/])ssh(?:[\\s]|$)",
+      "(?:^|[\\s/])passwd(?:[\\s]|$)",
+      "/etc/(?:shadow|sudoers)"
+    ]
+  }
+}
